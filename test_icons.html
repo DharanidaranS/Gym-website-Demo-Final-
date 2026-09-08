@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Icon Extractor</title>
+    <style>
+        body {
+            background-color: #111;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            gap: 50px;
+        }
+        .container {
+            width: 200px;
+            height: 200px;
+            position: relative;
+            border: 1px solid #333;
+        }
+        .icon {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: url('src/assets/logo.png');
+            background-size: cover;
+            background-position: center;
+        }
+        .iconDance {
+            clip-path: circle(12% at 32% 26%);
+            transform: translate(18%, 24%) scale(2);
+        }
+        .iconGym {
+            clip-path: circle(12% at 50% 21%);
+            transform: translate(0%, 29%) scale(2);
+        }
+        .iconZumba {
+            clip-path: circle(12% at 68% 26%);
+            transform: translate(-18%, 24%) scale(2);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="icon iconDance"></div>
+    </div>
+    <div class="container">
+        <div class="icon iconGym"></div>
+    </div>
+    <div class="container">
+        <div class="icon iconZumba"></div>
+    </div>
+</body>
+</html>

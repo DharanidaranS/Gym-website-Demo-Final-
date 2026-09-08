@@ -1,0 +1,132 @@
+.trainersSection {
+  background-color: var(--bg-dark);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.title {
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: var(--text-ash);
+  font-size: 1.1rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background-color: var(--bg-darker);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+}
+
+.imageWrapper {
+  position: relative;
+  height: 350px;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card:hover .image {
+  transform: scale(1.05);
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(32, 201, 120, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.card:hover .overlay {
+  opacity: 1;
+}
+
+.socialLink {
+  color: var(--bg-darkest);
+  background-color: var(--text-light);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform: translateY(20px);
+  transition: transform 0.3s ease, background-color 0.2s ease;
+}
+
+.card:hover .socialLink {
+  transform: translateY(0);
+}
+
+.socialLink:hover {
+  background-color: var(--bg-darkest);
+  color: var(--green-main);
+}
+
+.content {
+  padding: 25px;
+  text-align: center;
+}
+
+.name {
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+  color: var(--text-light);
+}
+
+.position {
+  color: var(--green-main);
+  font-weight: 500;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.divider {
+  width: 40px;
+  height: 2px;
+  background-color: var(--text-ash-dark);
+  margin: 15px auto;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.9rem;
+  color: var(--text-ash-light);
+}
+
+.details strong {
+  color: var(--text-ash);
+}

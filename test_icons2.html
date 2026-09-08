@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body { background: #111; color: white; display: flex; flex-wrap: wrap; gap: 10px; }
+  .box { width: 50px; height: 50px; border: 1px solid #555; position: relative; overflow: hidden; border-radius: 50%; }
+  .img { position: absolute; width: 100%; height: 100%; background-image: url('src/assets/logo.png'); background-size: 500%; background-repeat: no-repeat; }
+  .label { font-size: 10px; }
+</style>
+</head>
+<body>
+<script>
+// Dance (left)
+for(let x=20; x<=35; x+=2.5) {
+  for(let y=20; y<=35; y+=2.5) {
+    document.write(`<div class='box'><div class='img' style='background-position: ${x}% ${y}%'></div><div class='label'>${x},${y}</div></div>`);
+  }
+}
+document.write('<br><hr><br>');
+// Gym (center)
+for(let x=45; x<=55; x+=2.5) {
+  for(let y=15; y<=30; y+=2.5) {
+    document.write(`<div class='box'><div class='img' style='background-position: ${x}% ${y}%'></div><div class='label'>${x},${y}</div></div>`);
+  }
+}
+document.write('<br><hr><br>');
+// Zumba (right)
+for(let x=65; x<=80; x+=2.5) {
+  for(let y=20; y<=35; y+=2.5) {
+    document.write(`<div class='box'><div class='img' style='background-position: ${x}% ${y}%'></div><div class='label'>${x},${y}</div></div>`);
+  }
+}
+</script>
+</body>
+</html>

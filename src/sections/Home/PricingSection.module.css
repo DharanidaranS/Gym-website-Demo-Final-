@@ -1,0 +1,123 @@
+.pricingSection {
+  background-color: var(--bg-darker);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.title {
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: var(--text-ash);
+  font-size: 1.1rem;
+}
+
+.grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.card {
+  background-color: var(--bg-darkest);
+  border-radius: 12px;
+  padding: 40px 30px;
+  width: 100%;
+  max-width: 350px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.popular {
+  border-color: var(--green-main);
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(32, 201, 120, 0.15);
+  z-index: 2;
+}
+
+.badge {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--green-main);
+  color: var(--bg-darkest);
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+
+.name {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.priceContainer {
+  text-align: center;
+  margin-bottom: 15px;
+  cursor: default;
+}
+
+.price {
+  font-family: var(--font-heading);
+  font-size: 3.5rem;
+  color: var(--green-main);
+}
+
+.period {
+  color: var(--text-ash);
+  font-size: 1rem;
+}
+
+.desc {
+  text-align: center;
+  color: var(--text-ash-light);
+  margin-bottom: 30px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.features {
+  margin-bottom: 40px;
+  flex-grow: 1;
+}
+
+.features li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+  color: var(--text-light);
+  font-size: 0.95rem;
+}
+
+.icon {
+  color: var(--green-main);
+  flex-shrink: 0;
+  cursor: default;
+}
+
+.btnWrapper {
+  margin-top: auto;
+}
+
+.fullBtn {
+  width: 100%;
+}
+
+@media (max-width: 1024px) {
+  .popular {
+    transform: scale(1);
+  }
+}

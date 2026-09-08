@@ -1,0 +1,181 @@
+.logo.isAnimating .shard1 { animation: shatter1 5s cubic-bezier(0.25, 1, 0.5, 1) forwards; }
+.logo.isAnimating .shard2 { animation: shatter2 5s cubic-bezier(0.25, 1, 0.5, 1) forwards; }
+.logo.isAnimating .shard3 { animation: shatter3 5s cubic-bezier(0.25, 1, 0.5, 1) forwards; }
+.logo.isAnimating .shard4 { animation: shatter4 5s cubic-bezier(0.25, 1, 0.5, 1) forwards; }
+.logo.isAnimating .shard5 { animation: shatter5 5s cubic-bezier(0.25, 1, 0.5, 1) forwards; }
+.logo.isAnimating .shard6 { animation: shatter6 5s cubic-bezier(0.25, 1, 0.5, 1) forwards; }
+.logo.isAnimating .shard7 { animation: shatter7 5s cubic-bezier(0.25, 1, 0.5, 1) forwards; }
+.logo.isAnimating .shard8 { animation: shatter8 5s cubic-bezier(0.25, 1, 0.5, 1) forwards; }
+.logo.isAnimating .shard9 { animation: shatter9 5s cubic-bezier(0.25, 1, 0.5, 1) forwards; }
+.logo.isAnimating .shard10 { animation: shatter10 5s cubic-bezier(0.25, 1, 0.5, 1) forwards; }
+.logo.isAnimating .shard11 { animation: shatter11 5s cubic-bezier(0.25, 1, 0.5, 1) forwards; }
+
+.iconWrapper {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.iconDance, .iconGym, .iconZumba {
+  position: absolute;
+  opacity: 0;
+  transform: scale(0.5);
+  filter: drop-shadow(0 0 10px rgba(32, 201, 120, 0.8));
+}
+
+.logo.isAnimating .iconDance { animation: revealDance 5s forwards; }
+.logo.isAnimating .iconGym { animation: revealGym 5s forwards; }
+.logo.isAnimating .iconZumba { animation: revealZumba 5s forwards; }
+
+@keyframes revealDance {
+  0% { opacity: 0; transform: scale(0.5); }
+  20% { opacity: 0; transform: scale(0.5); }
+  24% { opacity: 1; transform: scale(1.2); }
+  36% { opacity: 1; transform: scale(1.2); }
+  40% { opacity: 0; transform: scale(0.5); }
+  100% { opacity: 0; transform: scale(0.5); }
+}
+
+@keyframes revealGym {
+  0% { opacity: 0; transform: scale(0.5); }
+  40% { opacity: 0; transform: scale(0.5); }
+  44% { opacity: 1; transform: scale(1.2); }
+  56% { opacity: 1; transform: scale(1.2); }
+  60% { opacity: 0; transform: scale(0.5); }
+  100% { opacity: 0; transform: scale(0.5); }
+}
+
+@keyframes revealZumba {
+  0% { opacity: 0; transform: scale(0.5); }
+  60% { opacity: 0; transform: scale(0.5); }
+  64% { opacity: 1; transform: scale(1.2); }
+  76% { opacity: 1; transform: scale(1.2); }
+  80% { opacity: 0; transform: scale(0.5); }
+  100% { opacity: 0; transform: scale(0.5); }
+}
+
+@keyframes shatter1 {
+  0%   { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+  8%   { transform: translate(-18px, 26px) rotate(-20deg); opacity: 1; filter: brightness(3); }
+  20%  { transform: translate(55px, 900px) rotate(321deg); opacity: 1; filter: brightness(1); }
+  21%  { transform: translate(55px, 900px) rotate(321deg); opacity: 0; }
+  79%  { transform: translate(55px, 900px) rotate(321deg); opacity: 0; }
+  80%  { transform: translate(55px, 900px) rotate(321deg); opacity: 1; }
+  92%  { transform: translate(-18px, 26px) rotate(-20deg); opacity: 1; filter: brightness(3); }
+  100% { transform: translate(0, 0) rotate(0deg); opacity: 1; filter: brightness(1); }
+}
+
+@keyframes shatter2 {
+  0%   { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+  8%   { transform: translate(10px, 31px) rotate(48deg); opacity: 1; filter: brightness(3); }
+  20%  { transform: translate(-22px, 900px) rotate(353deg); opacity: 1; filter: brightness(1); }
+  21%  { transform: translate(-22px, 900px) rotate(353deg); opacity: 0; }
+  79%  { transform: translate(-22px, 900px) rotate(353deg); opacity: 0; }
+  80%  { transform: translate(-22px, 900px) rotate(353deg); opacity: 1; }
+  92%  { transform: translate(10px, 31px) rotate(48deg); opacity: 1; filter: brightness(3); }
+  100% { transform: translate(0, 0) rotate(0deg); opacity: 1; filter: brightness(1); }
+}
+
+@keyframes shatter3 {
+  0%   { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+  8%   { transform: translate(-13px, -2px) rotate(-55deg); opacity: 1; filter: brightness(3); }
+  20%  { transform: translate(230px, 900px) rotate(-80deg); opacity: 1; filter: brightness(1); }
+  21%  { transform: translate(230px, 900px) rotate(-80deg); opacity: 0; }
+  79%  { transform: translate(230px, 900px) rotate(-80deg); opacity: 0; }
+  80%  { transform: translate(230px, 900px) rotate(-80deg); opacity: 1; }
+  92%  { transform: translate(-13px, -2px) rotate(-55deg); opacity: 1; filter: brightness(3); }
+  100% { transform: translate(0, 0) rotate(0deg); opacity: 1; filter: brightness(1); }
+}
+
+@keyframes shatter4 {
+  0%   { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+  8%   { transform: translate(-35px, 11px) rotate(25deg); opacity: 1; filter: brightness(3); }
+  20%  { transform: translate(295px, 900px) rotate(113deg); opacity: 1; filter: brightness(1); }
+  21%  { transform: translate(295px, 900px) rotate(113deg); opacity: 0; }
+  79%  { transform: translate(295px, 900px) rotate(113deg); opacity: 0; }
+  80%  { transform: translate(295px, 900px) rotate(113deg); opacity: 1; }
+  92%  { transform: translate(-35px, 11px) rotate(25deg); opacity: 1; filter: brightness(3); }
+  100% { transform: translate(0, 0) rotate(0deg); opacity: 1; filter: brightness(1); }
+}
+
+@keyframes shatter5 {
+  0%   { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+  8%   { transform: translate(-14px, -15px) rotate(74deg); opacity: 1; filter: brightness(3); }
+  20%  { transform: translate(76px, 900px) rotate(-21deg); opacity: 1; filter: brightness(1); }
+  21%  { transform: translate(76px, 900px) rotate(-21deg); opacity: 0; }
+  79%  { transform: translate(76px, 900px) rotate(-21deg); opacity: 0; }
+  80%  { transform: translate(76px, 900px) rotate(-21deg); opacity: 1; }
+  92%  { transform: translate(-14px, -15px) rotate(74deg); opacity: 1; filter: brightness(3); }
+  100% { transform: translate(0, 0) rotate(0deg); opacity: 1; filter: brightness(1); }
+}
+
+@keyframes shatter6 {
+  0%   { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+  8%   { transform: translate(32px, -35px) rotate(80deg); opacity: 1; filter: brightness(3); }
+  20%  { transform: translate(-173px, 900px) rotate(-360deg); opacity: 1; filter: brightness(1); }
+  21%  { transform: translate(-173px, 900px) rotate(-360deg); opacity: 0; }
+  79%  { transform: translate(-173px, 900px) rotate(-360deg); opacity: 0; }
+  80%  { transform: translate(-173px, 900px) rotate(-360deg); opacity: 1; }
+  92%  { transform: translate(32px, -35px) rotate(80deg); opacity: 1; filter: brightness(3); }
+  100% { transform: translate(0, 0) rotate(0deg); opacity: 1; filter: brightness(1); }
+}
+
+@keyframes shatter7 {
+  0%   { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+  8%   { transform: translate(30px, -1px) rotate(87deg); opacity: 1; filter: brightness(3); }
+  20%  { transform: translate(-219px, 900px) rotate(162deg); opacity: 1; filter: brightness(1); }
+  21%  { transform: translate(-219px, 900px) rotate(162deg); opacity: 0; }
+  79%  { transform: translate(-219px, 900px) rotate(162deg); opacity: 0; }
+  80%  { transform: translate(-219px, 900px) rotate(162deg); opacity: 1; }
+  92%  { transform: translate(30px, -1px) rotate(87deg); opacity: 1; filter: brightness(3); }
+  100% { transform: translate(0, 0) rotate(0deg); opacity: 1; filter: brightness(1); }
+}
+
+@keyframes shatter8 {
+  0%   { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+  8%   { transform: translate(-14px, 36px) rotate(-15deg); opacity: 1; filter: brightness(3); }
+  20%  { transform: translate(-152px, 900px) rotate(-342deg); opacity: 1; filter: brightness(1); }
+  21%  { transform: translate(-152px, 900px) rotate(-342deg); opacity: 0; }
+  79%  { transform: translate(-152px, 900px) rotate(-342deg); opacity: 0; }
+  80%  { transform: translate(-152px, 900px) rotate(-342deg); opacity: 1; }
+  92%  { transform: translate(-14px, 36px) rotate(-15deg); opacity: 1; filter: brightness(3); }
+  100% { transform: translate(0, 0) rotate(0deg); opacity: 1; filter: brightness(1); }
+}
+
+@keyframes shatter9 {
+  0%   { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+  8%   { transform: translate(-59px, 19px) rotate(87deg); opacity: 1; filter: brightness(3); }
+  20%  { transform: translate(-229px, 900px) rotate(287deg); opacity: 1; filter: brightness(1); }
+  21%  { transform: translate(-229px, 900px) rotate(287deg); opacity: 0; }
+  79%  { transform: translate(-229px, 900px) rotate(287deg); opacity: 0; }
+  80%  { transform: translate(-229px, 900px) rotate(287deg); opacity: 1; }
+  92%  { transform: translate(-59px, 19px) rotate(87deg); opacity: 1; filter: brightness(3); }
+  100% { transform: translate(0, 0) rotate(0deg); opacity: 1; filter: brightness(1); }
+}
+
+@keyframes shatter10 {
+  0%   { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+  8%   { transform: translate(-27px, -32px) rotate(-40deg); opacity: 1; filter: brightness(3); }
+  20%  { transform: translate(80px, 900px) rotate(-299deg); opacity: 1; filter: brightness(1); }
+  21%  { transform: translate(80px, 900px) rotate(-299deg); opacity: 0; }
+  79%  { transform: translate(80px, 900px) rotate(-299deg); opacity: 0; }
+  80%  { transform: translate(80px, 900px) rotate(-299deg); opacity: 1; }
+  92%  { transform: translate(-27px, -32px) rotate(-40deg); opacity: 1; filter: brightness(3); }
+  100% { transform: translate(0, 0) rotate(0deg); opacity: 1; filter: brightness(1); }
+}
+
+@keyframes shatter11 {
+  0%   { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+  8%   { transform: translate(39px, 39px) rotate(-33deg); opacity: 1; filter: brightness(3); }
+  20%  { transform: translate(258px, 900px) rotate(-147deg); opacity: 1; filter: brightness(1); }
+  21%  { transform: translate(258px, 900px) rotate(-147deg); opacity: 0; }
+  79%  { transform: translate(258px, 900px) rotate(-147deg); opacity: 0; }
+  80%  { transform: translate(258px, 900px) rotate(-147deg); opacity: 1; }
+  92%  { transform: translate(39px, 39px) rotate(-33deg); opacity: 1; filter: brightness(3); }
+  100% { transform: translate(0, 0) rotate(0deg); opacity: 1; filter: brightness(1); }
+}
+

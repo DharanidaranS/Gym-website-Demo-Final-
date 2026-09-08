@@ -1,0 +1,84 @@
+.testSection {
+  background-color: var(--bg-dark);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.title {
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+}
+
+.carousel {
+  display: flex;
+  gap: 30px;
+  overflow-x: auto;
+  padding-bottom: 30px;
+  scroll-snap-type: x mandatory;
+}
+
+/* Hide scrollbar for carousel */
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+.carousel {
+  -ms-overflow-style: none; 
+  scrollbar-width: none; 
+}
+
+.card {
+  min-width: 350px;
+  max-width: 450px;
+  background-color: var(--bg-darker);
+  padding: 40px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  scroll-snap-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.stars {
+  color: var(--green-main);
+  display: flex;
+  gap: 5px;
+  margin-bottom: 20px;
+}
+
+.text {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--text-ash-light);
+  margin-bottom: 30px;
+  flex-grow: 1;
+  font-style: italic;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.authorImg {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--green-main);
+}
+
+.authorName {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+  .card {
+    min-width: 300px;
+    padding: 30px 20px;
+  }
+}

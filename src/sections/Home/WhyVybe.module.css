@@ -1,0 +1,57 @@
+.whySection {
+  background-color: var(--bg-dark);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.title {
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background-color: var(--bg-darker);
+  padding: 40px 30px;
+  border-radius: 8px;
+  border-top: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  background-color: var(--bg-darkest);
+  border-top-color: var(--green-main);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.number {
+  font-family: var(--font-heading);
+  font-size: 3.5rem;
+  color: rgba(32, 201, 120, 0.2);
+  margin-bottom: 10px;
+  line-height: 1;
+  transition: color 0.3s ease;
+}
+
+.card:hover .number {
+  color: var(--green-main);
+}
+
+.cardTitle {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  letter-spacing: 0.5px;
+}
+
+.cardDesc {
+  color: var(--text-ash-light);
+  line-height: 1.6;
+}
