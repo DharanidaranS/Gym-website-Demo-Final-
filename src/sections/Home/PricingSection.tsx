@@ -3,10 +3,10 @@ import { Check } from 'lucide-react';
 import { pricing } from '../../data/pricing';
 import Button from '../../components/Button';
 import styles from './PricingSection.module.css';
-import { motion } from 'framer-motion';
+import { motion, type Variants } from 'framer-motion';
 
 const PricingSection = () => {
-  const containerVariants = {
+  const containerVariants: Variants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
@@ -17,7 +17,7 @@ const PricingSection = () => {
     }
   };
 
-  const headerVariants = {
+  const headerVariants: Variants = {
     hidden: { opacity: 0, y: -20 },
     visible: { 
       opacity: 1, 
@@ -26,7 +26,7 @@ const PricingSection = () => {
     }
   };
 
-  const cardVariants = {
+  const cardVariants: Variants = {
     hidden: { opacity: 0, y: 50 },
     visible: { 
       opacity: 1, 
@@ -35,7 +35,7 @@ const PricingSection = () => {
     }
   };
 
-  const featureVariants = {
+  const featureVariants: Variants = {
     hidden: { opacity: 0, x: -20 },
     visible: { 
       opacity: 1, 
@@ -46,7 +46,8 @@ const PricingSection = () => {
 
   return (
     <section className={`section-padding ${styles.pricingSection}`}>
-      <div className={`container`}>
+        <div className={styles.overlay}></div>
+      <div className={`container`} style={{ position: 'relative', zIndex: 1 }}>
         <motion.div 
           className={styles.header}
           initial="hidden"
@@ -65,7 +66,7 @@ const PricingSection = () => {
           viewport={{ once: true, amount: 0.1 }}
           variants={containerVariants}
         >
-          {pricing.map((plan, idx) => (
+          {pricing.map((plan) => (
             <motion.div 
               key={plan.id} 
               className={`${styles.card} ${plan.popular ? styles.popular : ''}`}
@@ -133,6 +134,7 @@ const PricingSection = () => {
             </motion.div>
           ))}
         </motion.div>
+
       </div>
     </section>
   );

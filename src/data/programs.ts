@@ -26,5 +26,19 @@ export const programs = [
     description: 'Improve mobility, agility, and core strength for everyday life.',
     icon: 'Activity',
     image: 'https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=1469&auto=format&fit=crop'
+  },
+  {
+    id: 5,
+    title: 'Cardio & Endurance',
+    description: 'Elevate your heart rate and build stamina with state-of-the-art cardio equipment.',
+    icon: 'Heart',
+    image: 'https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=1470&auto=format&fit=crop'
+  },
+  {
+    id: 6,
+    title: 'Recovery & Mobility',
+    description: 'Accelerate recovery with specialized stretching, yoga, and massage tools.',
+    icon: 'Zap',
+    image: 'https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1520&auto=format&fit=crop'
   }
 ];

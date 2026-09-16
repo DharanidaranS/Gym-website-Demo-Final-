@@ -42,19 +42,17 @@
 }
 
 .container {
-  max-width: var(--max-width);
+  max-width: 1400px;
   width: 100%;
   margin: 0 auto;
-  padding: 0 10px;
-  /* Reduced padding to move logo further left */
+  padding: 0 30px;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 30px;
 }
 
 .logo {
-  margin-left: -10px;
-  margin-right: 50px;
   flex-shrink: 0;
   position: relative;
   display: flex;
@@ -406,11 +404,12 @@
 .rightSection {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 35px;
 }
 
 .socials {
   display: flex;
+  align-items: center;
   gap: 15px;
 }
 
@@ -419,7 +418,7 @@
   transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
   display: flex;
   align-items: center;
-  display: inline-block;
+  justify-content: center;
 }
 
 .socials a:hover {
@@ -447,7 +446,10 @@
   position: relative;
   overflow: hidden;
   box-shadow: 0 4px 15px rgba(32, 201, 120, 0.2);
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
 }
 
 .joinBtn::after {
@@ -583,6 +585,10 @@
   display: none;
   color: var(--text-light);
   z-index: 101;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
 }
 
 /* Mobile Menu */
@@ -627,6 +633,11 @@
   color: var(--green-main);
 }
 
+.mobileLink:active {
+  color: #B026FF;
+  transform: scale(0.95);
+}
+
 .mobileJoinBtn {
   margin-top: 20px;
   background-color: var(--green-main);
@@ -637,6 +648,13 @@
   border-radius: 4px;
   font-size: 1.5rem;
   letter-spacing: 1px;
+  transition: all 0.2s ease;
+}
+
+.mobileJoinBtn:active {
+  background-color: #B026FF !important;
+  box-shadow: 0 0 30px rgba(176, 38, 255, 0.8) !important;
+  transform: scale(0.95);
 }
 
 /* Responsive */

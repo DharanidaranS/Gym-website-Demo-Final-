@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { gallery } from '../../data/gallery';
 import styles from './GallerySection.module.css';
 import { Maximize2, X } from 'lucide-react';
+import { motion, AnimatePresence } from 'framer-motion';
 
 const GallerySection = () => {
   const [filter, setFilter] = useState('All');
@@ -32,32 +33,53 @@ const GallerySection = () => {
           </div>
         </div>
 
-        <div className={styles.grid}>
-          {filteredGallery.map((item, idx) => (
-            <div 
-              key={item.id} 
-              className={`scroll-reveal ${styles.galleryItem}`}
-              style={{ animationDelay: `${(idx % 4) * 0.1}s` }}
-              onClick={() => setLightboxImg(item.image)}
-            >
-              <img src={item.image} alt={item.title} />
-              <div className={styles.overlay}>
-                <Maximize2 size={32} className={styles.icon} />
-                <p>{item.title}</p>
-              </div>
-            </div>
-          ))}
-        </div>
+        <motion.div layout className={styles.grid}>
+          <AnimatePresence mode="popLayout">
+            {filteredGallery.map((item) => (
+              <motion.div 
+                key={item.id} 
+                layout
+                initial={{ opacity: 0, scale: 0.8 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0, scale: 0.8 }}
+                transition={{ duration: 0.4 }}
+                className={styles.galleryItem}
+                onClick={() => setLightboxImg(item.image)}
+              >
+                <img src={item.image} alt={item.title} />
+                <div className={styles.overlay}>
+                  <Maximize2 size={32} className={styles.icon} />
+                  <p>{item.title}</p>
+                </div>
+              </motion.div>
+            ))}
+          </AnimatePresence>
+        </motion.div>
       </div>
 
-      {lightboxImg && (
-        <div className={styles.lightbox} onClick={() => setLightboxImg(null)}>
-          <button className={styles.closeBtn} onClick={() => setLightboxImg(null)}>
-            <X size={32} />
-          </button>
-          <img src={lightboxImg} alt="Enlarged" onClick={(e) => e.stopPropagation()} />
-        </div>
-      )}
+      <AnimatePresence>
+        {lightboxImg && (
+          <motion.div 
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            className={styles.lightbox} 
+            onClick={() => setLightboxImg(null)}
+          >
+            <button className={styles.closeBtn} onClick={() => setLightboxImg(null)}>
+              <X size={32} />
+            </button>
+            <motion.img 
+              initial={{ scale: 0.8 }}
+              animate={{ scale: 1 }}
+              exit={{ scale: 0.8 }}
+              src={lightboxImg} 
+              alt="Enlarged" 
+              onClick={(e) => e.stopPropagation()} 
+            />
+          </motion.div>
+        )}
+      </AnimatePresence>
     </section>
   );
 };

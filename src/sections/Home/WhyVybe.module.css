@@ -1,5 +1,9 @@
 .whySection {
   background-color: var(--bg-dark);
+  background-image: linear-gradient(to bottom, rgba(15, 15, 15, 0.9), rgba(15, 15, 15, 0.85)), url('/why-vybe-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* Creates a cool parallax effect */
 }
 
 .header {
@@ -22,14 +26,8 @@
   padding: 40px 30px;
   border-radius: 8px;
   border-top: 2px solid transparent;
-  transition: all 0.3s ease;
-}
-
-.card:hover {
-  background-color: var(--bg-darkest);
-  border-top-color: var(--green-main);
-  transform: translateY(-5px);
-  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  transform-style: preserve-3d;
+  perspective: 1000px;
 }
 
 .number {
@@ -38,11 +36,6 @@
   color: rgba(32, 201, 120, 0.2);
   margin-bottom: 10px;
   line-height: 1;
-  transition: color 0.3s ease;
-}
-
-.card:hover .number {
-  color: var(--green-main);
 }
 
 .cardTitle {
@@ -54,4 +47,28 @@
 .cardDesc {
   color: var(--text-ash-light);
   line-height: 1.6;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .whySection {
+    background-attachment: scroll; /* Fix for iOS parallax bug */
+  }
+
+  .header {
+    margin-bottom: 40px;
+  }
+
+  .title {
+    font-size: clamp(2rem, 8vw, 2.5rem);
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .card {
+    padding: 30px 20px;
+  }
 }

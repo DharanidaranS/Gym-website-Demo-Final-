@@ -12,7 +12,6 @@ const Pricing = () => {
         <PageHeader 
           title="MEMBERSHIPS" 
           subtitle="Invest in your strongest self."
-          bgImage="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=2000&auto=format&fit=crop"
         />
         <PricingSection />
         <Faq />

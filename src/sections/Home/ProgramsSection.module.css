@@ -120,3 +120,15 @@
 .card:hover .exploreBtn span {
   transform: translateX(5px);
 }
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .exploreBtn span {
+    animation: bounceRight 1.5s infinite;
+  }
+  
+  @keyframes bounceRight {
+    0%, 100% { transform: translateX(0); }
+    50% { transform: translateX(5px); }
+  }
+}

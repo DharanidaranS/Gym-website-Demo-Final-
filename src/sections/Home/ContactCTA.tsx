@@ -3,7 +3,7 @@ import Button from '../../components/Button';
 import styles from './ContactCTA.module.css';
 import { MapPin, Phone, Mail, MessageCircle } from 'lucide-react';
 import { Instagram } from '../../components/Icons';
-import { motion } from 'framer-motion';
+import { motion, type Variants } from 'framer-motion';
 
 const ContactCTA = () => {
   const [formData, setFormData] = useState({
@@ -25,7 +25,7 @@ const ContactCTA = () => {
     setFormData({ name: '', phone: '', email: '', program: '', message: '' });
   };
 
-  const containerVariants = {
+  const containerVariants: Variants = {
     hidden: { opacity: 0 },
     visible: { 
       opacity: 1,
@@ -36,7 +36,7 @@ const ContactCTA = () => {
     }
   };
 
-  const itemVariants = {
+  const itemVariants: Variants = {
     hidden: { opacity: 0, y: 30 },
     visible: { 
       opacity: 1, 
@@ -48,7 +48,7 @@ const ContactCTA = () => {
     }
   };
 
-  const infoItemVariants = {
+  const infoItemVariants: Variants = {
     hidden: { opacity: 0, y: 30 },
     visible: { 
       opacity: 1, 
@@ -63,7 +63,7 @@ const ContactCTA = () => {
     }
   };
 
-  const iconHoverVariants = {
+  const iconHoverVariants: Variants = {
     hidden: { scale: 0 },
     visible: { 
       scale: 1, 
@@ -78,7 +78,7 @@ const ContactCTA = () => {
     }
   };
 
-  const formVariants = {
+  const formVariants: Variants = {
     hidden: { opacity: 0, x: 50 },
     visible: { 
       opacity: 1, 
@@ -93,7 +93,7 @@ const ContactCTA = () => {
     }
   };
 
-  const inputVariants = {
+  const inputVariants: Variants = {
     hidden: { opacity: 0, y: 20 },
     visible: { 
       opacity: 1, 

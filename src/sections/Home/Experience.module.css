@@ -32,29 +32,34 @@
 }
 
 .tagsContainer {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  padding: 30px;
-  background: linear-gradient(to top, rgba(11, 13, 12, 0.9) 0%, transparent 100%);
   display: flex;
   flex-wrap: wrap;
   gap: 15px;
   justify-content: center;
+  padding: 15px 0;
 }
 
 .tag {
-  background: rgba(17, 20, 19, 0.7);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  border: 1px solid var(--green-main);
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   color: var(--text-light);
-  padding: 8px 20px;
-  border-radius: 30px;
-  font-size: 0.9rem;
-  font-weight: 500;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
   letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.activeTag {
+  background: linear-gradient(135deg, var(--green-main) 0%, #159b5d 100%) !important;
+  color: var(--bg-darkest) !important;
+  border-color: transparent !important;
+  box-shadow: 0 8px 25px rgba(32, 201, 120, 0.4) !important;
 }
 
 @media (max-width: 768px) {

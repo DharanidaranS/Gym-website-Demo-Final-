@@ -6,12 +6,19 @@
   align-items: center;
   justify-content: center;
   text-align: center;
-  background-image: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2000&auto=format&fit=crop');
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
+  background-color: var(--bg-darkest);
   overflow: hidden;
 }
+
+.particlesContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
 
 .overlay {
   position: absolute;
@@ -20,8 +27,8 @@
   width: 100%;
   height: 100%;
   background: linear-gradient(to bottom,
-      rgba(11, 13, 12, 0.6) 0%,
-      rgba(11, 13, 12, 0.8) 50%,
+      rgba(11, 13, 12, 0.5) 0%,
+      rgba(11, 13, 12, 0.7) 50%,
       rgba(11, 13, 12, 1) 100%);
   z-index: 1;
 }
@@ -237,4 +244,47 @@
   display: inline-block;
   margin-left: 10px;
   margin-bottom: 8px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .title {
+    font-size: clamp(2.5rem, 12vw, 4rem);
+    margin-bottom: 15px;
+  }
+  
+  .wordRow {
+    gap: 10px;
+  }
+  
+  .subtitle {
+    font-size: 1rem;
+    margin-bottom: 30px;
+    padding: 0 10px;
+  }
+  
+  .ctas {
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+  }
+  
+  .ctas > * {
+    width: 80%;
+    max-width: 300px;
+  }
+
+  .inlineLogo {
+    height: 2em;
+    margin-left: 5px;
+    margin-bottom: 5px;
+  }
+
+  /* Auto-play word animations on mobile since there is no hover */
+  .wordDumbbell { animation: dumbbellPress 4s infinite ease-in-out; animation-delay: 0s; }
+  .wordBand { animation: bandStretch 4s infinite ease-in-out; animation-delay: 0.6s; }
+  .wordKettlebell { animation: kettlebellSwing 4s infinite ease-in-out; animation-delay: 1.2s; }
+  .wordPullup { animation: pullUp 4s infinite ease-in-out; animation-delay: 1.8s; }
+  .wordJump { animation: squatJump 4s infinite cubic-bezier(0.28, 0.84, 0.42, 1); animation-delay: 2.4s; }
+  .wordDrop { animation: heavyDrop 4s infinite ease-out; animation-delay: 3.0s; }
 }

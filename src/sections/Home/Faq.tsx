@@ -25,23 +25,22 @@ const Faq = () => {
           {faqs.map((faq, idx) => (
             <div 
               key={faq.id} 
-              className={`scroll-reveal ${styles.item} ${openId === faq.id ? styles.open : ''}`}
+              className="scroll-reveal"
               style={{ animationDelay: `${idx * 0.1}s` }}
             >
-              <button 
-                className={styles.question} 
-                onClick={() => toggleAccordion(faq.id)}
-                aria-expanded={openId === faq.id}
-              >
-                <span>{faq.question}</span>
-                <ChevronDown className={styles.icon} size={24} />
-              </button>
-              <div 
-                className={styles.answerWrapper}
-                style={{ maxHeight: openId === faq.id ? '200px' : '0' }}
-              >
-                <div className={styles.answer}>
-                  {faq.answer}
+              <div className={`${styles.item} ${openId === faq.id ? styles.open : ''}`}>
+                <button 
+                  className={styles.question} 
+                  onClick={() => toggleAccordion(faq.id)}
+                  aria-expanded={openId === faq.id}
+                >
+                  <span>{faq.question}</span>
+                  <ChevronDown className={styles.icon} size={24} />
+                </button>
+                <div className={styles.answerWrapper}>
+                  <div className={styles.answer}>
+                    {faq.answer}
+                  </div>
                 </div>
               </div>
             </div>
