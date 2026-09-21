@@ -23,7 +23,7 @@ export const trainers = [
     position: 'Personal Trainer',
     specialization: 'Weight Loss',
     experience: '5+ Years',
-    image: 'https://images.unsplash.com/photo-1611672585731-fa10603fb9e0?q=80&w=1374&auto=format&fit=crop',
+    image: '/coach-3.jpg',
     instagram: '#'
   },
   {
@@ -32,7 +32,7 @@ export const trainers = [
     position: 'Performance Coach',
     specialization: 'Strength & Conditioning',
     experience: '7+ Years',
-    image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=1522&auto=format&fit=crop',
+    image: '/coach-4.jpg',
     instagram: '#'
   }
 ];

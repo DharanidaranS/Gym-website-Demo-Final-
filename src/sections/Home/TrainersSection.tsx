@@ -15,7 +15,7 @@ const TrainersSection = () => {
           {trainers.map((trainer, idx) => (
             <div key={trainer.id} className={`scroll-reveal ${styles.card}`} style={{ animationDelay: `${idx * 0.15}s` }}>
               <div className={styles.imageWrapper}>
-                <img src={trainer.image} alt={trainer.name} className={styles.image} />
+                <img src={trainer.image} alt={trainer.name} className={styles.image} style={trainer.id === 4 ? { objectPosition: 'top' } : undefined} />
                 <div className={styles.overlay}>
                   <a href={trainer.instagram} className={styles.socialLink} aria-label="Instagram">
                     <Instagram size={24} />

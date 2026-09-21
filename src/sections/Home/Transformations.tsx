@@ -24,30 +24,21 @@ const Transformations = () => {
     },
     {
       id: 3,
-      name: 'Bhashini',
-      type: 'Fat → Athletic',
-      weightLoss: '-7 kg',
-      duration: '5 months',
-      imageBefore: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=800&auto=format&fit=crop',
-      imageAfter: 'https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?q=80&w=800&auto=format&fit=crop'
-    },
-    {
-      id: 4,
-      name: 'Rajesh',
-      type: 'Fat → Muscle',
+      name: 'RAJESH',
+      type: 'Fat -> Muscle',
       weightLoss: '-12 kg',
       duration: '4 months',
-      imageBefore: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=800&auto=format&fit=crop',
-      imageAfter: 'https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=800&auto=format&fit=crop'
+      imageBefore: '/images/before.jpg',
+      imageAfter: '/images/after.jpg'
     },
     {
       id: 5,
-      name: 'Sarah Davis',
-      type: 'Weight Loss',
-      weightLoss: '-18 kg',
+      name: 'Dharanidaran',
+      type: 'Lean -> Muscular',
+      weightLoss: '+10 kg',
       duration: '6 months',
-      imageBefore: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=800&auto=format&fit=crop',
-      imageAfter: 'https://images.unsplash.com/photo-1548690312-e3b507d8c110?q=80&w=800&auto=format&fit=crop'
+      imageBefore: '/images/dharanidaran_before.jpg',
+      imageAfter: '/images/dharanidaran_after.jpg'
     },
     {
       id: 6,
