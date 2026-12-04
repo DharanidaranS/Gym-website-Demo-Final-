@@ -1,13 +1,26 @@
 .hero {
   position: relative;
   height: 100vh;
-  min-height: 600px;
+  min-height: 640px;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
-  background-color: var(--bg-darkest);
+  background-color: var(--bg-dark);
+  padding-top: var(--header-height);
   overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=2000&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.44;
+  filter: contrast(1.12) brightness(0.85);
+  z-index: 0;
 }
 
 .particlesContainer {
@@ -16,9 +29,8 @@
   left: 0;
   width: 100%;
   height: 100%;
-  z-index: 0;
+  z-index: 2;
 }
-
 
 .overlay {
   position: absolute;
@@ -26,34 +38,39 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(to bottom,
-      rgba(11, 13, 12, 0.5) 0%,
-      rgba(11, 13, 12, 0.7) 50%,
-      rgba(11, 13, 12, 1) 100%);
+  background: radial-gradient(circle at center, rgba(225, 29, 46, 0.14) 0%, rgba(8, 8, 8, 0.35) 55%),
+    linear-gradient(
+      to bottom,
+      rgba(8, 8, 8, 0.45) 0%,
+      rgba(8, 8, 8, 0.55) 55%,
+      rgba(8, 8, 8, 0.98) 100%
+    );
+  pointer-events: none;
   z-index: 1;
 }
 
 .content {
   position: relative;
-  z-index: 2;
-  max-width: 900px;
-  padding: 0 20px;
+  z-index: 3;
+  max-width: 920px;
+  padding: 0 24px;
 }
 
 .trustLine {
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   letter-spacing: 3px;
   text-transform: uppercase;
-  color: var(--green-main);
-  margin-bottom: 24px;
+  color: var(--red-light);
+  margin-bottom: 22px;
   font-weight: 600;
 }
 
 .title {
   font-size: clamp(3rem, 8vw, 6rem);
-  line-height: 1;
+  line-height: 1.02;
   margin-bottom: 20px;
-  text-shadow: 0 4px 20px rgba(0,0,0,0.5);
+  color: var(--text-light);
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.7);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -63,7 +80,7 @@
 
 .wordRow {
   display: flex;
-  gap: 15px;
+  gap: 16px;
   justify-content: center;
   flex-wrap: wrap;
 }
@@ -71,13 +88,14 @@
 .title span {
   display: inline-block;
   cursor: pointer;
+  transition: color 0.2s ease, text-shadow 0.2s ease;
 }
 
 /* 1. Dumbbell Press: dip and press up */
 .wordDumbbell:hover {
   animation: dumbbellPress 1s ease-in-out;
-  color: var(--green-main);
-  text-shadow: 0 0 20px rgba(32, 201, 120, 0.5);
+  color: var(--red-light);
+  text-shadow: 0 0 24px rgba(225, 29, 46, 0.65);
 }
 @keyframes dumbbellPress {
   0% { transform: translateY(0); }
@@ -89,8 +107,8 @@
 /* 2. Resistance Band: horizontal stretch */
 .wordBand:hover {
   animation: bandStretch 0.8s ease-in-out;
-  color: var(--green-main);
-  text-shadow: 0 0 20px rgba(32, 201, 120, 0.5);
+  color: var(--red-light);
+  text-shadow: 0 0 24px rgba(225, 29, 46, 0.65);
 }
 @keyframes bandStretch {
   0% { transform: scale(1, 1); }
@@ -102,8 +120,8 @@
 /* 3. Kettlebell Swing: hinge swing */
 .wordKettlebell:hover {
   animation: kettlebellSwing 1.2s ease-in-out;
-  color: var(--green-main);
-  text-shadow: 0 0 20px rgba(32, 201, 120, 0.5);
+  color: var(--red-light);
+  text-shadow: 0 0 24px rgba(225, 29, 46, 0.65);
   transform-origin: top center;
 }
 @keyframes kettlebellSwing {
@@ -118,7 +136,7 @@
 .wordPullup:hover {
   animation: pullUp 1.5s ease-in-out;
   color: var(--text-light);
-  text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+  text-shadow: 0 0 22px rgba(255, 255, 255, 0.65);
 }
 @keyframes pullUp {
   0% { transform: translateY(0); }
@@ -131,7 +149,7 @@
 .wordJump:hover {
   animation: squatJump 1s cubic-bezier(0.28, 0.84, 0.42, 1);
   color: var(--text-light);
-  text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+  text-shadow: 0 0 22px rgba(255, 255, 255, 0.65);
 }
 @keyframes squatJump {
   0% { transform: translateY(0); }
@@ -145,7 +163,7 @@
 .wordDrop:hover {
   animation: heavyDrop 0.8s ease-out;
   color: var(--text-light);
-  text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+  text-shadow: 0 0 22px rgba(255, 255, 255, 0.65);
 }
 @keyframes heavyDrop {
   0% { transform: translateY(0); }
@@ -159,43 +177,43 @@
 }
 
 .highlight {
-  color: var(--green-main);
+  color: var(--red-main);
 }
 
 .subtitle {
-  font-size: clamp(1.2rem, 3vw, 1.8rem);
+  font-size: clamp(1.15rem, 2.8vw, 1.65rem);
   color: var(--text-ash-light);
-  margin-bottom: 40px;
+  margin-bottom: 38px;
   font-weight: 300;
 }
 
 .ctas {
   display: flex;
-  gap: 20px;
+  gap: 18px;
   justify-content: center;
   flex-wrap: wrap;
 }
 
 .scrollIndicator {
   position: absolute;
-  bottom: 40px;
+  bottom: 32px;
   left: 50%;
   transform: translateX(-50%);
-  z-index: 2;
+  z-index: 3;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   color: var(--text-ash);
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   text-transform: uppercase;
   letter-spacing: 2px;
   animation: pulse 2s infinite;
 }
 
 .mouse {
-  width: 30px;
-  height: 50px;
+  width: 28px;
+  height: 46px;
   border: 2px solid var(--text-ash);
   border-radius: 20px;
   position: relative;
@@ -204,12 +222,12 @@
 .mouse::before {
   content: '';
   position: absolute;
-  top: 10px;
+  top: 9px;
   left: 50%;
   transform: translateX(-50%);
   width: 4px;
   height: 8px;
-  background-color: var(--green-main);
+  background-color: var(--red-main);
   border-radius: 4px;
   animation: scrollDown 2s infinite;
 }
@@ -219,7 +237,6 @@
     transform: translate(-50%, 0);
     opacity: 1;
   }
-
   100% {
     transform: translate(-50%, 15px);
     opacity: 0;
@@ -227,12 +244,9 @@
 }
 
 @keyframes pulse {
-
-  0%,
-  100% {
+  0%, 100% {
     opacity: 0.6;
   }
-
   50% {
     opacity: 1;
   }
@@ -244,6 +258,7 @@
   display: inline-block;
   margin-left: 10px;
   margin-bottom: 8px;
+  filter: hue-rotate(-145deg);
 }
 
 /* Mobile Responsive */
@@ -252,23 +267,23 @@
     font-size: clamp(2.5rem, 12vw, 4rem);
     margin-bottom: 15px;
   }
-  
+
   .wordRow {
     gap: 10px;
   }
-  
+
   .subtitle {
     font-size: 1rem;
     margin-bottom: 30px;
     padding: 0 10px;
   }
-  
+
   .ctas {
     flex-direction: column;
     width: 100%;
     align-items: center;
   }
-  
+
   .ctas > * {
     width: 80%;
     max-width: 300px;
@@ -280,7 +295,6 @@
     margin-bottom: 5px;
   }
 
-  /* Auto-play word animations on mobile since there is no hover */
   .wordDumbbell { animation: dumbbellPress 4s infinite ease-in-out; animation-delay: 0s; }
   .wordBand { animation: bandStretch 4s infinite ease-in-out; animation-delay: 0.6s; }
   .wordKettlebell { animation: kettlebellSwing 4s infinite ease-in-out; animation-delay: 1.2s; }

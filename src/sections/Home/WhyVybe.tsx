@@ -61,23 +61,23 @@ const WhyVybe = () => {
     },
     hover: {
       backgroundColor: "var(--bg-darkest)",
-      borderTopColor: "var(--green-main)",
-      y: -15,
-      scale: 1.05,
-      rotateX: 5,
-      rotateY: -5,
-      boxShadow: "0 25px 50px -12px rgba(32, 201, 120, 0.15)",
+      borderTopColor: "var(--red-main)",
+      y: -12,
+      scale: 1.03,
+      rotateX: 4,
+      rotateY: -4,
+      boxShadow: "0 24px 48px -12px rgba(225, 29, 46, 0.2)",
       transition: { type: "spring", stiffness: 300, damping: 20 }
     }
   };
 
   const numberVariants: Variants = {
-    hidden: { color: "rgba(32, 201, 120, 0.2)", scale: 1, x: 0 },
-    visible: { color: "rgba(32, 201, 120, 0.2)", scale: 1, x: 0 },
+    hidden: { color: "rgba(225, 29, 46, 0.24)", scale: 1, x: 0 },
+    visible: { color: "rgba(225, 29, 46, 0.24)", scale: 1, x: 0 },
     hover: {
-      color: "var(--green-main)",
-      scale: 1.3,
-      x: 10,
+      color: "var(--red-light)",
+      scale: 1.25,
+      x: 8,
       transition: { type: "spring", stiffness: 400, damping: 15 }
     }
   };
@@ -117,7 +117,7 @@ const WhyVybe = () => {
                   cursor: "default"
                 }}
                 whileHover={{ 
-                  color: "var(--green-main)", 
+                  color: "var(--red-light)", 
                   scale: 1.1,
                   y: -5,
                   transition: { type: "spring", stiffness: 500, damping: 10 }

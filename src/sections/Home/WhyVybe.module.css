@@ -1,30 +1,55 @@
 .whySection {
+  position: relative;
+  overflow: hidden;
   background-color: var(--bg-dark);
-  background-image: linear-gradient(to bottom, rgba(15, 15, 15, 0.9), rgba(15, 15, 15, 0.85)), url('/why-vybe-bg.jpg');
+}
+
+.whySection::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('/why-vybe-bg.jpg');
   background-size: cover;
   background-position: center;
-  background-attachment: fixed; /* Creates a cool parallax effect */
+  background-attachment: fixed;
+  filter: grayscale(100%) contrast(1.15) brightness(0.26);
+  z-index: 0;
+}
+
+.whySection::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(8, 8, 8, 0.72), rgba(8, 8, 8, 0.88));
+  z-index: 0;
+}
+
+.whySection > * {
+  position: relative;
+  z-index: 1;
 }
 
 .header {
   text-align: center;
-  margin-bottom: 60px;
+  margin-bottom: 56px;
 }
 
 .title {
   font-size: clamp(2.5rem, 4vw, 3.5rem);
+  color: var(--text-light);
 }
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 30px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
 }
 
 .card {
   background-color: var(--bg-darker);
-  padding: 40px 30px;
-  border-radius: 8px;
+  padding: 36px 28px;
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle);
   border-top: 2px solid transparent;
   transform-style: preserve-3d;
   perspective: 1000px;
@@ -32,31 +57,39 @@
 
 .number {
   font-family: var(--font-heading);
-  font-size: 3.5rem;
-  color: rgba(32, 201, 120, 0.2);
-  margin-bottom: 10px;
+  font-size: 3.4rem;
+  color: rgba(225, 29, 46, 0.24);
+  margin-bottom: 12px;
   line-height: 1;
 }
 
 .cardTitle {
-  font-size: 1.3rem;
-  margin-bottom: 15px;
-  letter-spacing: 0.5px;
+  font-size: 1.35rem;
+  margin-bottom: 14px;
+  letter-spacing: 0.6px;
+  color: var(--text-light);
 }
 
 .cardDesc {
   color: var(--text-ash-light);
-  line-height: 1.6;
+  line-height: 1.65;
+  font-size: 0.96rem;
 }
 
-/* Mobile Responsive */
+@media (max-width: 992px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+}
+
 @media (max-width: 768px) {
-  .whySection {
-    background-attachment: scroll; /* Fix for iOS parallax bug */
+  .whySection::before {
+    background-attachment: scroll;
   }
 
   .header {
-    margin-bottom: 40px;
+    margin-bottom: 36px;
   }
 
   .title {
@@ -65,10 +98,10 @@
 
   .grid {
     grid-template-columns: 1fr;
-    gap: 20px;
+    gap: 18px;
   }
 
   .card {
-    padding: 30px 20px;
+    padding: 28px 22px;
   }
 }

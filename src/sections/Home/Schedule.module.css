@@ -4,44 +4,47 @@
 
 .header {
   text-align: center;
-  margin-bottom: 60px;
+  margin-bottom: 52px;
 }
 
 .title {
   font-size: clamp(2.5rem, 4vw, 3.5rem);
   margin-bottom: 10px;
+  color: var(--text-light);
 }
 
 .subtitle {
   color: var(--text-ash);
-  font-size: 1.1rem;
+  font-size: 1.08rem;
 }
 
 .tableContainer {
   overflow-x: auto;
   background-color: var(--bg-darker);
-  border-radius: 8px;
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.4);
 }
 
 .table {
   width: 100%;
   border-collapse: collapse;
-  min-width: 800px;
+  min-width: 820px;
 }
 
 .table th, .table td {
-  padding: 20px;
+  padding: 18px 16px;
   text-align: center;
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.06);
 }
 
 .table th {
-  background-color: rgba(11, 13, 12, 0.5);
-  color: var(--text-ash-light);
+  background-color: rgba(8, 8, 8, 0.85);
+  color: var(--text-light);
   font-family: var(--font-heading);
   font-size: 1.2rem;
-  letter-spacing: 1px;
+  letter-spacing: 1.2px;
+  border-bottom: 2px solid var(--red-main);
 }
 
 .timeCol {
@@ -52,30 +55,30 @@
 
 .badge {
   display: inline-block;
-  padding: 6px 12px;
+  padding: 6px 14px;
   border-radius: 4px;
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   font-weight: 600;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.6px;
   text-transform: uppercase;
 }
 
 .strength {
-  background-color: rgba(32, 201, 120, 0.1);
-  color: var(--green-main);
-  border: 1px solid rgba(32, 201, 120, 0.3);
+  background-color: rgba(225, 29, 46, 0.16);
+  color: var(--red-light);
+  border: 1px solid rgba(225, 29, 46, 0.45);
 }
 
 .cardio {
-  background-color: rgba(243, 156, 18, 0.1);
-  color: #f39c12;
-  border: 1px solid rgba(243, 156, 18, 0.3);
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.25);
 }
 
 .functional {
-  background-color: rgba(52, 152, 219, 0.1);
-  color: #3498db;
-  border: 1px solid rgba(52, 152, 219, 0.3);
+  background-color: rgba(153, 27, 27, 0.22);
+  color: #FCA5A5;
+  border: 1px solid rgba(225, 29, 46, 0.3);
 }
 
 .closed {
@@ -84,22 +87,22 @@
 
 .mobileView {
   display: none;
-  gap: 20px;
+  gap: 18px;
 }
 
 .dayCard {
   background-color: var(--bg-darker);
-  border-radius: 8px;
-  padding: 20px;
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  padding: 22px;
+  border: 1px solid var(--border-subtle);
 }
 
 .dayCard h3 {
   font-family: var(--font-heading);
   color: var(--text-light);
   font-size: 1.5rem;
-  margin-bottom: 15px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--red-main);
   padding-bottom: 10px;
 }
 
@@ -116,7 +119,7 @@
 }
 
 .mobTime {
-  color: var(--text-ash);
+  color: var(--text-ash-light);
   font-size: 0.95rem;
 }
 
@@ -127,11 +130,11 @@
   .mobileView {
     display: flex;
     overflow-x: auto;
-    padding-bottom: 20px;
+    padding-bottom: 16px;
     scroll-snap-type: x mandatory;
   }
   .dayCard {
-    min-width: 280px;
+    min-width: 270px;
     scroll-snap-align: start;
   }
 }

@@ -4,29 +4,34 @@
 
 .header {
   text-align: center;
-  margin-bottom: 50px;
+  margin-bottom: 48px;
 }
 
 .title {
   font-size: clamp(2.5rem, 4vw, 3.5rem);
-  margin-bottom: 15px;
+  margin-bottom: 14px;
+  color: var(--text-light);
 }
 
 .subtitle {
   color: var(--text-ash);
-  font-size: 1.1rem;
+  font-size: 1.08rem;
 }
 
 .gallery {
   position: relative;
-  border-radius: 12px;
+  border-radius: 14px;
   overflow: hidden;
-  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+  padding: 20px;
+  background: var(--bg-darker);
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.6);
 }
 
 .mainImg {
   width: 100%;
-  height: 60vh;
+  height: 58vh;
+  min-height: 360px;
   object-fit: cover;
   display: block;
 }
@@ -34,36 +39,46 @@
 .tagsContainer {
   display: flex;
   flex-wrap: wrap;
-  gap: 15px;
+  gap: 14px;
   justify-content: center;
-  padding: 15px 0;
+  padding: 12px 0 4px;
 }
 
 .tag {
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(255, 255, 255, 0.04);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
   color: var(--text-light);
-  padding: 14px 28px;
+  padding: 13px 26px;
   border-radius: 8px;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   font-weight: 600;
   letter-spacing: 1px;
   text-transform: uppercase;
   transition: all 0.3s ease;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
 }
 
 .activeTag {
-  background: linear-gradient(135deg, var(--green-main) 0%, #159b5d 100%) !important;
-  color: var(--bg-darkest) !important;
-  border-color: transparent !important;
-  box-shadow: 0 8px 25px rgba(32, 201, 120, 0.4) !important;
+  background: linear-gradient(135deg, var(--red-main) 0%, var(--red-dark) 100%) !important;
+  color: #FFFFFF !important;
+  border-color: var(--red-light) !important;
+  box-shadow: 0 8px 25px rgba(225, 29, 46, 0.45) !important;
 }
 
 @media (max-width: 768px) {
+  .gallery {
+    padding: 12px;
+  }
+
   .mainImg {
-    height: 40vh;
+    height: 38vh;
+    min-height: 240px;
+  }
+
+  .tag {
+    padding: 10px 18px;
+    font-size: 0.82rem;
   }
 }

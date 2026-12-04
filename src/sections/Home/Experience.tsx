@@ -100,7 +100,7 @@ const Experience = () => {
                   cursor: "default"
                 }}
                 whileHover={{ 
-                  color: "var(--green-main)", 
+                  color: "var(--red-light)", 
                   scale: 1.1,
                   y: -5,
                   transition: { type: "spring", stiffness: 500, damping: 10 }
@@ -150,8 +150,8 @@ const Experience = () => {
                 whileHover={{
                   scale: 1.05,
                   y: -4,
-                  boxShadow: '0 12px 24px rgba(32, 201, 120, 0.25)',
-                  borderColor: 'rgba(32, 201, 120, 0.6)',
+                  boxShadow: '0 12px 24px rgba(225, 29, 46, 0.28)',
+                  borderColor: 'rgba(225, 29, 46, 0.65)',
                   transition: { type: "spring", stiffness: 300, damping: 15 }
                 }}
                 whileTap={{ scale: 0.96, y: 0 }}

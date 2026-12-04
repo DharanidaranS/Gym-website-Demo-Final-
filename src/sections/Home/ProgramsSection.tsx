@@ -59,7 +59,7 @@ const ProgramsSection = () => {
                 variants={cardVariants}
                 whileHover={{ 
                   y: -10,
-                  boxShadow: "0 25px 50px rgba(32, 201, 120, 0.15)",
+                  boxShadow: "0 24px 48px rgba(225, 29, 46, 0.18)",
                   transition: { type: "spring", stiffness: 300, damping: 20 }
                 }}
               >
@@ -74,7 +74,7 @@ const ProgramsSection = () => {
                 <div className={styles.content}>
                   <motion.div 
                     className={styles.iconWrapper}
-                    whileHover={{ rotate: 360, scale: 1.1, backgroundColor: "var(--green-main)", color: "var(--bg-dark)" }}
+                    whileHover={{ rotate: 360, scale: 1.1, backgroundColor: "var(--red-light)", color: "#FFFFFF" }}
                     transition={{ type: "spring", stiffness: 300, damping: 20 }}
                   >
                     <IconComponent size={28} />

@@ -4,50 +4,54 @@
 
 .header {
   text-align: center;
-  margin-bottom: 50px;
+  margin-bottom: 48px;
 }
 
 .title {
   font-size: clamp(2.5rem, 4vw, 3.5rem);
-  margin-bottom: 30px;
+  margin-bottom: 28px;
+  color: var(--text-light);
 }
 
 .filters {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 15px;
+  gap: 12px;
 }
 
 .filterBtn {
   background-color: transparent;
-  border: 1px solid var(--text-ash-dark);
+  border: 1px solid var(--border-subtle);
   color: var(--text-ash-light);
-  padding: 8px 24px;
+  padding: 9px 22px;
   border-radius: 30px;
   font-size: 0.9rem;
+  font-weight: 500;
   letter-spacing: 1px;
-  transition: all 0.3s ease;
+  transition: all 0.25s ease;
 }
 
 .filterBtn:hover, .filterBtn.active {
-  background-color: var(--green-main);
-  color: var(--bg-darkest);
-  border-color: var(--green-main);
+  background-color: var(--red-main);
+  color: #FFFFFF;
+  border-color: var(--red-main);
+  box-shadow: 0 4px 16px rgba(225, 29, 46, 0.35);
 }
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
 
 .galleryItem {
   position: relative;
-  height: 250px;
-  border-radius: 8px;
+  height: 260px;
+  border-radius: 10px;
   overflow: hidden;
   cursor: pointer;
+  border: 1px solid var(--border-subtle);
 }
 
 .galleryItem img {
@@ -58,7 +62,7 @@
 }
 
 .galleryItem:hover img {
-  transform: scale(1.1);
+  transform: scale(1.08);
 }
 
 .overlay {
@@ -67,12 +71,12 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background-color: rgba(32, 201, 120, 0.8);
+  background-color: rgba(225, 29, 46, 0.82);
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  color: var(--bg-darkest);
+  color: #FFFFFF;
   opacity: 0;
   transition: opacity 0.3s ease;
 }
@@ -98,7 +102,7 @@
   left: 0;
   width: 100vw;
   height: 100vh;
-  background-color: rgba(11, 13, 12, 0.95);
+  background-color: rgba(8, 8, 8, 0.96);
   z-index: 1000;
   display: flex;
   justify-content: center;
@@ -111,28 +115,41 @@
   max-width: 90%;
   max-height: 90vh;
   object-fit: contain;
-  border-radius: 4px;
-  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 12px 44px rgba(0, 0, 0, 0.65);
   cursor: default;
 }
 
 .closeBtn {
   position: absolute;
-  top: 30px;
-  right: 30px;
-  color: var(--text-light);
-  background: none;
-  border: none;
+  top: 28px;
+  right: 28px;
+  color: #FFFFFF;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
   z-index: 1001;
-  transition: color 0.2s ease;
+  transition: all 0.2s ease;
 }
 
 .closeBtn:hover {
-  color: var(--green-main);
+  background-color: var(--red-main);
+  border-color: var(--red-main);
 }
 
-/* Mobile Responsive */
+@media (max-width: 992px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 @media (max-width: 768px) {
   .title {
     font-size: clamp(2rem, 8vw, 2.5rem);
@@ -149,21 +166,20 @@
   }
 
   .grid {
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-    gap: 10px;
+    gap: 14px;
   }
 
   .galleryItem {
-    height: 200px;
+    height: 210px;
   }
 
   .overlay {
     opacity: 1;
-    background: linear-gradient(to top, rgba(32, 201, 120, 0.9) 0%, transparent 60%);
+    background: linear-gradient(to top, rgba(225, 29, 46, 0.88) 0%, transparent 60%);
     justify-content: flex-end;
-    padding-bottom: 15px;
+    padding-bottom: 14px;
   }
-  
+
   .overlay p {
     font-size: 1.2rem;
   }
@@ -174,7 +190,7 @@
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 520px) {
   .grid {
     grid-template-columns: 1fr;
   }

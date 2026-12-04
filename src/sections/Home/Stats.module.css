@@ -1,25 +1,27 @@
 .statsSection {
   background-color: var(--bg-dark);
-  padding: 80px 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 72px 0;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
 }
 
 .container {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 30px;
+  gap: 24px;
   text-align: center;
 }
 
 .statItem {
-  padding: 40px 20px;
-  border-radius: 16px;
-  background: transparent;
-  transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  padding: 36px 20px;
+  border-radius: 12px;
+  background: var(--bg-darker);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
   position: relative;
-  border: 1px solid transparent;
+  border: 1px solid var(--border-subtle);
   cursor: default;
   perspective: 1200px;
+  overflow: hidden;
 }
 
 .statItem::before {
@@ -29,7 +31,7 @@
   left: 50%;
   width: 0;
   height: 0;
-  background: radial-gradient(circle, rgba(57, 255, 136, 0.3) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(225, 29, 46, 0.3) 0%, transparent 70%);
   border-radius: 50%;
   transform: translate(-50%, -50%);
   opacity: 0;
@@ -37,9 +39,10 @@
 }
 
 .statItem:hover {
-  background: rgba(17, 20, 19, 0.5);
-  border-color: rgba(32, 201, 120, 0.1);
-  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5), inset 0 0 10px rgba(32, 201, 120, 0.05);
+  background: var(--bg-darkest);
+  border-color: var(--border-red);
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.6), 0 0 25px rgba(225, 29, 46, 0.14);
 }
 
 .statItem:hover::before {
@@ -50,58 +53,53 @@
   0% {
     width: 0;
     height: 0;
-    opacity: 0.8;
+    opacity: 0.85;
   }
-
   100% {
-    width: 400px;
-    height: 400px;
+    width: 360px;
+    height: 360px;
     opacity: 0;
   }
 }
 
 .number {
-  font-size: clamp(3rem, 5vw, 4rem);
-  color: var(--green-main);
-  margin-bottom: 10px;
+  font-size: clamp(2.8rem, 4.5vw, 3.8rem);
+  color: var(--red-main);
+  margin-bottom: 8px;
   position: relative;
   z-index: 1;
-  transition: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  transition: all 0.45s cubic-bezier(0.68, -0.55, 0.265, 1.55);
   transform-style: preserve-3d;
-  text-shadow: 0 0 10px transparent;
 }
 
 .statItem:hover .number {
-  transform: translateZ(60px) scale(1.3) rotateX(10deg) rotateY(-5deg);
-  color: #fff;
+  transform: scale(1.14);
+  color: #FFFFFF;
   text-shadow:
-    0 15px 25px rgba(0, 0, 0, 0.6),
-    0 -5px 15px rgba(57, 255, 136, 0.4),
-    5px 0 20px rgba(32, 201, 120, 0.3),
-    -5px 0 20px rgba(10, 89, 49, 0.3);
+    0 10px 20px rgba(0, 0, 0, 0.7),
+    0 0 18px rgba(225, 29, 46, 0.7);
 }
 
 .label {
   font-family: var(--font-heading);
-  font-size: 1.2rem;
-  letter-spacing: 1px;
-  color: var(--text-ash);
+  font-size: 1.15rem;
+  letter-spacing: 1.5px;
+  color: var(--text-ash-light);
   text-transform: uppercase;
   position: relative;
   z-index: 1;
-  transition: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  transition: all 0.35s ease;
 }
 
 .statItem:hover .label {
-  color: var(--green-light);
-  letter-spacing: 4px;
-  transform: translateY(10px) scale(1.05);
-  text-shadow: 0 0 10px rgba(57, 255, 136, 0.3);
+  color: var(--red-light);
+  letter-spacing: 2.5px;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .container {
     grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
   }
 }
 

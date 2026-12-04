@@ -13,30 +13,33 @@
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(18, 18, 18, 0.85); /* Dark overlay so text/cards are visible */
+  background: rgba(8, 8, 8, 0.88);
   z-index: 0;
 }
 
 .header {
   text-align: center;
-  margin-bottom: 60px;
+  margin-bottom: 56px;
 }
 
 .title {
   font-size: clamp(2.5rem, 4vw, 3.5rem);
   margin-bottom: 10px;
+  color: var(--text-light);
 }
 
 .subtitle {
   color: var(--text-ash);
-  font-size: 1.1rem;
+  font-size: 1.08rem;
 }
 
 .grid {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 30px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  align-items: stretch;
+  max-width: 1120px;
+  margin: 0 auto;
 }
 
 .card {
@@ -44,17 +47,16 @@
   border-radius: 12px;
   padding: 40px 30px;
   width: 100%;
-  max-width: 350px;
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-subtle);
   position: relative;
   display: flex;
   flex-direction: column;
 }
 
 .popular {
-  border-color: var(--green-main);
-  transform: scale(1.05);
-  box-shadow: 0 10px 30px rgba(32, 201, 120, 0.15);
+  border: 2px solid var(--red-main);
+  transform: scale(1.03);
+  box-shadow: 0 14px 36px rgba(225, 29, 46, 0.2);
   z-index: 2;
 }
 
@@ -63,31 +65,33 @@
   top: -15px;
   left: 50%;
   transform: translateX(-50%);
-  background-color: var(--green-main);
-  color: var(--bg-darkest);
-  padding: 6px 15px;
+  background-color: var(--red-main);
+  color: #FFFFFF;
+  padding: 6px 18px;
   border-radius: 20px;
   font-family: var(--font-heading);
   font-size: 1rem;
-  letter-spacing: 1px;
+  letter-spacing: 1.5px;
+  box-shadow: 0 4px 14px rgba(225, 29, 46, 0.45);
 }
 
 .name {
   font-size: 1.8rem;
-  margin-bottom: 15px;
+  margin-bottom: 14px;
   text-align: center;
+  color: var(--text-light);
 }
 
 .priceContainer {
   text-align: center;
-  margin-bottom: 15px;
+  margin-bottom: 14px;
   cursor: default;
 }
 
 .price {
   font-family: var(--font-heading);
   font-size: 3.5rem;
-  color: var(--green-main);
+  color: var(--red-light);
 }
 
 .period {
@@ -98,13 +102,13 @@
 .desc {
   text-align: center;
   color: var(--text-ash-light);
-  margin-bottom: 30px;
+  margin-bottom: 28px;
   font-size: 0.95rem;
   line-height: 1.5;
 }
 
 .features {
-  margin-bottom: 40px;
+  margin-bottom: 36px;
   flex-grow: 1;
 }
 
@@ -112,13 +116,13 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  margin-bottom: 15px;
+  margin-bottom: 14px;
   color: var(--text-light);
   font-size: 0.95rem;
 }
 
 .icon {
-  color: var(--green-main);
+  color: var(--red-main);
   flex-shrink: 0;
   cursor: default;
 }
@@ -131,7 +135,16 @@
   width: 100%;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 992px) {
+  .pricingSection {
+    background-attachment: scroll;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+  }
+
   .popular {
     transform: scale(1);
   }

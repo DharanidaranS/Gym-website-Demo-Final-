@@ -3,27 +3,37 @@
 }
 
 .header {
-  margin-bottom: 50px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.subtitle {
+  display: block;
+  color: var(--red-light);
+  font-family: var(--font-heading);
+  letter-spacing: 2.5px;
+  margin-bottom: 8px;
+  font-size: 1.15rem;
 }
 
 .title {
-  font-size: clamp(2rem, 4vw, 3rem);
-  margin-bottom: 10px;
+  font-size: clamp(2.2rem, 4vw, 3.3rem);
+  color: var(--text-light);
+  margin-bottom: 0;
 }
 
 .scrollContainerWrapper {
   width: 100%;
   overflow: hidden;
   position: relative;
-  padding: 30px 0;
-  /* Apply padding directly to the wrapper so overflow boundary is expanded */
+  padding: 24px 0;
 }
 
 .scrollTrack {
   display: flex;
   gap: 24px;
   width: max-content;
-  animation: scrollMarquee 25s linear infinite;
+  animation: scrollMarquee 26s linear infinite;
 }
 
 .scrollTrack.paused {
@@ -34,23 +44,20 @@
   0% {
     transform: translateX(0);
   }
-
   100% {
     transform: translateX(calc(-50% - 12px));
   }
-
-  /* 12px is half the 24px gap to ensure seamless loop */
 }
 
 .card {
   min-width: 350px;
-  max-width: 400px;
+  max-width: 380px;
   flex: 0 0 auto;
   scroll-snap-align: start;
-  background-color: #1a1a1a;
+  background-color: var(--bg-darker);
   border-radius: 12px;
   overflow: hidden;
-  border: 1px solid var(--green-main);
+  border: 1px solid rgba(255, 255, 255, 0.12);
   display: flex;
   flex-direction: column;
   position: relative;
@@ -59,17 +66,19 @@
 }
 
 .card:hover {
-  transform: scale(1.03) translateY(-10px);
+  transform: scale(1.03) translateY(-8px);
   z-index: 10;
-  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.6);
-  border-color: #fff;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.65), 0 0 24px rgba(225, 29, 46, 0.2);
+  border-color: var(--red-main);
 }
 
 .imageSplit {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  height: 280px;
+  height: 270px;
   width: 100%;
+  gap: 2px;
+  background-color: var(--bg-dark);
 }
 
 .imgContainer {
@@ -92,35 +101,36 @@
   position: absolute;
   bottom: 10px;
   left: 10px;
-  background: rgba(11, 13, 12, 0.85);
+  background: rgba(8, 8, 8, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.25);
   padding: 4px 10px;
   border-radius: 4px;
   font-family: var(--font-heading);
-  letter-spacing: 0.5px;
-  font-size: 0.75rem;
+  letter-spacing: 0.8px;
+  font-size: 0.78rem;
   font-weight: 600;
-  color: #fff;
+  color: #FFFFFF;
 }
 
 .badgeAfter {
   position: absolute;
   bottom: 10px;
   right: 10px;
-  background: var(--green-main);
+  background: var(--red-main);
   padding: 4px 10px;
   border-radius: 4px;
   font-family: var(--font-heading);
-  letter-spacing: 0.5px;
-  font-size: 0.75rem;
+  letter-spacing: 0.8px;
+  font-size: 0.78rem;
   font-weight: 700;
-  color: var(--bg-darkest);
+  color: #FFFFFF;
 }
 
 .content {
   padding: 20px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
 }
 
 .rowTop {
@@ -132,14 +142,14 @@
 .name {
   font-size: 1.15rem;
   font-weight: 700;
-  color: #fff;
+  color: #FFFFFF;
   margin: 0;
 }
 
 .weightLoss {
   font-size: 1.15rem;
   font-weight: 700;
-  color: var(--green-main);
+  color: var(--red-light);
 }
 
 .rowBottom {

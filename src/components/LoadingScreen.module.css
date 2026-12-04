@@ -26,7 +26,7 @@
 .ambientLight1 {
   width: 400px;
   height: 400px;
-  background: rgba(0, 255, 136, 0.12);
+  background: rgba(225, 29, 46, 0.16);
   top: -100px;
   left: -100px;
 }
@@ -34,7 +34,7 @@
 .ambientLight2 {
   width: 350px;
   height: 350px;
-  background: rgba(0, 180, 255, 0.08);
+  background: rgba(255, 255, 255, 0.08);
   bottom: -50px;
   right: -50px;
   animation-delay: -4s;
@@ -54,7 +54,6 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  /* Stunning pop-in entrance */
   animation: logoEntrance 1.2s cubic-bezier(0.2, 0.9, 0.3, 1.3) forwards;
   transform-style: preserve-3d;
 }
@@ -70,27 +69,27 @@
 .orbitalRing1 {
   width: 250px;
   height: 250px;
-  border: 1px dashed rgba(0, 255, 136, 0.4);
-  border-top: 3px solid var(--green-main);
-  border-bottom: 3px solid var(--green-main);
-  box-shadow: 0 0 15px rgba(0, 255, 136, 0.2);
+  border: 1px dashed rgba(225, 29, 46, 0.45);
+  border-top: 3px solid var(--red-main);
+  border-bottom: 3px solid var(--red-main);
+  box-shadow: 0 0 18px rgba(225, 29, 46, 0.28);
   animation: orbit1 6s linear infinite;
 }
 
 .orbitalRing2 {
   width: 320px;
   height: 320px;
-  border: 1px dotted rgba(255, 255, 255, 0.2);
-  border-left: 2px solid rgba(0, 180, 255, 0.8);
-  border-right: 2px solid rgba(0, 180, 255, 0.8);
+  border: 1px dotted rgba(255, 255, 255, 0.22);
+  border-left: 2px solid rgba(255, 255, 255, 0.85);
+  border-right: 2px solid rgba(255, 255, 255, 0.85);
   animation: orbit2 10s linear infinite reverse;
 }
 
 .orbitalRing3 {
   width: 400px;
   height: 400px;
-  border: 1px solid rgba(0, 255, 136, 0.1);
-  border-top: 2px solid rgba(0, 255, 136, 0.6);
+  border: 1px solid rgba(225, 29, 46, 0.14);
+  border-top: 2px solid rgba(255, 59, 78, 0.7);
   animation: orbit3 4s cubic-bezier(0.68, -0.55, 0.265, 1.55) infinite;
 }
 
@@ -115,8 +114,8 @@
   width: 120px;
   height: 120px;
   border-radius: 50%;
-  border: 2px solid rgba(0, 255, 136, 0.8);
-  box-shadow: 0 0 20px rgba(0, 255, 136, 0.4), inset 0 0 20px rgba(0, 255, 136, 0.4);
+  border: 2px solid rgba(225, 29, 46, 0.85);
+  box-shadow: 0 0 20px rgba(225, 29, 46, 0.45), inset 0 0 20px rgba(225, 29, 46, 0.45);
   animation: ripple 2.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
   z-index: -1;
   opacity: 0;
@@ -128,7 +127,7 @@
 
 .logo {
   height: 150px;
-  filter: drop-shadow(0 0 30px rgba(0, 255, 136, 0.6)) brightness(1.2) contrast(1.15);
+  filter: hue-rotate(-145deg) drop-shadow(0 0 30px rgba(225, 29, 46, 0.65)) brightness(1.2) contrast(1.15);
   animation: floatLogo 4s ease-in-out infinite, premiumPulse 2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
   transform-style: preserve-3d;
   z-index: 2;
@@ -145,11 +144,11 @@
 .loader {
   width: 100%;
   height: 4px;
-  background-color: rgba(255, 255, 255, 0.05);
-  overflow: visible; /* changed for glow */
+  background-color: rgba(255, 255, 255, 0.08);
+  overflow: visible;
   border-radius: 4px;
   position: relative;
-  box-shadow: inset 0 1px 3px rgba(0,0,0,0.8);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.8);
 }
 
 .bar {
@@ -157,20 +156,19 @@
   top: 0;
   left: 0;
   height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(0, 255, 136, 1), #fff);
+  background: linear-gradient(90deg, transparent, var(--red-main), #FFFFFF);
   border-radius: 4px;
-  box-shadow: 0 0 15px var(--green-main);
+  box-shadow: 0 0 15px var(--red-main);
   z-index: 2;
   transition: width 0.1s linear;
 }
 
-/* Add a glowing trail to the loader */
 .barGlow {
   position: absolute;
   top: 0;
   left: 0;
   height: 100%;
-  background: var(--green-main);
+  background: var(--red-main);
   filter: blur(8px);
   opacity: 0.8;
   z-index: 1;
@@ -182,8 +180,8 @@
   font-family: var(--font-heading);
   font-size: 24px;
   letter-spacing: 2px;
-  text-shadow: 0 0 10px rgba(0, 255, 136, 0.6);
-  opacity: 0.9;
+  text-shadow: 0 0 12px rgba(225, 29, 46, 0.65);
+  opacity: 0.95;
 }
 
 @keyframes logoEntrance {
@@ -209,18 +207,8 @@
 }
 
 @keyframes premiumPulse {
-  0%, 100% { filter: drop-shadow(0 0 30px rgba(0, 255, 136, 0.5)) brightness(1.2) contrast(1.1); }
-  50% { filter: drop-shadow(0 0 60px rgba(0, 255, 136, 0.9)) brightness(1.4) contrast(1.2); }
-}
-
-@keyframes loadingBar {
-  0% { transform: translateX(-150%); }
-  100% { transform: translateX(250%); }
-}
-
-@keyframes shimmer {
-  0% { background-position: 100% 0; }
-  100% { background-position: -100% 0; }
+  0%, 100% { filter: hue-rotate(-145deg) drop-shadow(0 0 28px rgba(225, 29, 46, 0.5)) brightness(1.2) contrast(1.1); }
+  50% { filter: hue-rotate(-145deg) drop-shadow(0 0 55px rgba(255, 59, 78, 0.85)) brightness(1.35) contrast(1.2); }
 }
 
 @keyframes fadeOut {

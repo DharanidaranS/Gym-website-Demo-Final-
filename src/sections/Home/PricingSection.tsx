@@ -74,7 +74,7 @@ const PricingSection = () => {
               whileHover={{ 
                 y: -15,
                 scale: plan.popular ? 1.07 : 1.02,
-                boxShadow: "0 25px 50px rgba(32, 201, 120, 0.15)",
+                boxShadow: "0 24px 48px rgba(225, 29, 46, 0.22)",
                 transition: { type: "spring", stiffness: 300, damping: 20 }
               }}
             >
@@ -92,7 +92,7 @@ const PricingSection = () => {
               <h3 className={styles.name}>{plan.name}</h3>
               <motion.div 
                 className={styles.priceContainer}
-                whileHover={{ scale: 1.1, color: "var(--green-light)" }}
+                whileHover={{ scale: 1.06, color: "var(--red-light)" }}
               >
                 <span className={styles.price}>{plan.price}</span>
                 <span className={styles.period}>{plan.period}</span>

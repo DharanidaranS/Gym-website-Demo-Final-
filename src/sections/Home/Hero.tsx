@@ -2,7 +2,6 @@ import React, { useEffect, useState, useMemo } from 'react';
 import { NavLink } from 'react-router-dom';
 import styles from './Hero.module.css';
 import Button from '../../components/Button';
-import logo from '../../assets/logo.png';
 import Particles, { initParticlesEngine } from "@tsparticles/react";
 import { loadSlim } from "@tsparticles/slim";
 
@@ -35,21 +34,21 @@ const Hero = () => {
         grab: {
           distance: 200,
           links: {
-            opacity: 0.8,
-            color: "#20c978",
+            opacity: 0.85,
+            color: "#FF3B4E",
           },
         },
       },
     },
     particles: {
       color: {
-        value: "#20c978",
+        value: "#E11D2E",
       },
       links: {
-        color: "#149650",
+        color: "#B91C1C",
         distance: 150,
         enable: true,
-        opacity: 0.4,
+        opacity: 0.45,
         width: 1.5,
       },
       move: {

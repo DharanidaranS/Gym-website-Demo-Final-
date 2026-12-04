@@ -1,58 +1,58 @@
 .footer {
-  background-color: var(--bg-darkest);
-  border-top: 1px solid rgba(255, 255, 255, 0.05);
-  padding: 80px 0 30px;
+  background-color: #050505;
+  border-top: 1px solid var(--border-subtle);
+  padding: 80px 0 32px;
   color: var(--text-ash-light);
 }
 
 .container {
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 0 24px;
 }
 
 .top {
   display: grid;
   grid-template-columns: 2fr 1fr 1fr 1fr;
-  gap: 40px;
-  margin-bottom: 60px;
+  gap: 48px;
+  margin-bottom: 56px;
 }
 
-.brandInfo .logo img {
-  height: 60px;
-}
 .brandInfo .logo {
+  height: 60px;
   margin-bottom: 20px;
+  filter: hue-rotate(-145deg) brightness(1.25) contrast(1.15);
 }
 
 .description {
   font-size: 0.95rem;
   color: var(--text-ash);
   margin-bottom: 24px;
-  line-height: 1.8;
-  max-width: 400px;
+  line-height: 1.75;
+  max-width: 380px;
 }
 
 .socials {
   display: flex;
-  gap: 15px;
+  gap: 16px;
 }
 
 .socials a {
-  color: var(--green-main);
+  color: var(--red-main);
   transition: color 0.2s ease, transform 0.2s ease;
 }
 
 .socials a:hover {
-  color: var(--green-light);
+  color: var(--red-light);
   transform: translateY(-2px);
 }
 
 .heading {
   font-family: var(--font-heading);
-  font-size: 1.5rem;
+  font-size: 1.45rem;
   color: var(--text-light);
   margin-bottom: 20px;
+  letter-spacing: 1px;
 }
 
 .links nav {
@@ -62,23 +62,32 @@
 }
 
 .links nav a {
-  transition: color 0.2s ease;
+  color: var(--text-ash);
+  transition: color 0.2s ease, transform 0.2s ease;
+  width: fit-content;
 }
 
 .links nav a:hover {
-  color: var(--green-main);
+  color: var(--red-light);
+  transform: translateX(3px);
 }
 
 .contact ul, .hours ul {
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  gap: 14px;
+  color: var(--text-ash);
 }
 
 .contact li {
   display: flex;
   align-items: center;
   gap: 10px;
+}
+
+.contact li svg {
+  color: var(--red-main);
+  flex-shrink: 0;
 }
 
 .hours li strong {
@@ -90,29 +99,32 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-top: 30px;
-  border-top: 1px solid var(--green-main);
+  padding-top: 28px;
+  border-top: 1px solid var(--red-main);
   font-size: 0.9rem;
   color: var(--text-ash);
 }
 
 .tagline {
-  color: var(--green-main);
+  color: var(--red-light);
+  font-weight: 500;
 }
 
 @media (max-width: 1024px) {
   .top {
     grid-template-columns: 1fr 1fr;
+    gap: 36px;
   }
 }
 
 @media (max-width: 600px) {
   .top {
     grid-template-columns: 1fr;
+    gap: 32px;
   }
   .bottom {
     flex-direction: column;
     text-align: center;
-    gap: 15px;
+    gap: 12px;
   }
 }

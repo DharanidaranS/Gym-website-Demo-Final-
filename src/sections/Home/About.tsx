@@ -58,7 +58,7 @@ const About = () => {
             whileHover={{
               scale: 1.05,
               rotate: -2,
-              boxShadow: "0px 30px 60px rgba(32, 201, 120, 0.3)",
+              boxShadow: "0px 24px 48px rgba(225, 29, 46, 0.28)",
               filter: "brightness(1.1) contrast(1.1)",
               zIndex: 10
             }}
@@ -72,7 +72,7 @@ const About = () => {
             whileHover={{
               scale: 1.05,
               rotate: 2,
-              boxShadow: "0px 30px 60px rgba(32, 201, 120, 0.3)",
+              boxShadow: "0px 24px 48px rgba(225, 29, 46, 0.28)",
               filter: "brightness(1.1) contrast(1.1)",
               zIndex: 10
             }}
@@ -86,7 +86,7 @@ const About = () => {
             whileHover={{
               scale: 1.05,
               rotate: -2,
-              boxShadow: "0px 30px 60px rgba(32, 201, 120, 0.3)",
+              boxShadow: "0px 24px 48px rgba(225, 29, 46, 0.28)",
               filter: "brightness(1.1) contrast(1.1)",
               zIndex: 10
             }}
@@ -100,7 +100,7 @@ const About = () => {
             whileHover={{
               scale: 1.05,
               rotate: 2,
-              boxShadow: "0px 30px 60px rgba(32, 201, 120, 0.3)",
+              boxShadow: "0px 24px 48px rgba(225, 29, 46, 0.28)",
               filter: "brightness(1.1) contrast(1.1)",
               zIndex: 10
             }}
@@ -125,7 +125,7 @@ const About = () => {
             {features.map((feature, idx) => (
               <motion.li key={idx} variants={itemVariants}>
                 <motion.div
-                  whileHover={{ rotate: 15, scale: 1.2, color: 'var(--green-main)' }}
+                  whileHover={{ rotate: 15, scale: 1.2, color: 'var(--red-light)' }}
                   transition={{ type: "spring", stiffness: 300, damping: 20 }}
                 >
                   <CheckCircle size={20} className={styles.icon} />

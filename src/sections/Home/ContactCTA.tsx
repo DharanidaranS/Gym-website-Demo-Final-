@@ -56,9 +56,9 @@ const ContactCTA = () => {
       transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } 
     },
     hover: { 
-      backgroundColor: "rgba(32, 201, 120, 0.05)",
-      x: 10,
-      boxShadow: "0 4px 20px rgba(0, 0, 0, 0.2)",
+      backgroundColor: "rgba(225, 29, 46, 0.08)",
+      x: 8,
+      boxShadow: "0 6px 22px rgba(0, 0, 0, 0.3)",
       transition: { type: "spring", stiffness: 300, damping: 20 }
     }
   };
@@ -72,8 +72,8 @@ const ContactCTA = () => {
     hover: { 
       rotate: [0, -15, 15, -15, 15, 0],
       scale: 1.1,
-      backgroundColor: "rgba(32, 201, 120, 0.2)",
-      borderColor: "rgba(32, 201, 120, 0.6)",
+      backgroundColor: "rgba(225, 29, 46, 0.25)",
+      borderColor: "rgba(225, 29, 46, 0.7)",
       transition: { duration: 0.5 }
     }
   };
@@ -161,8 +161,8 @@ const ContactCTA = () => {
           </div>
           
           <motion.div variants={itemVariants} className={styles.socials}>
-            <motion.a whileHover={{ y: -5, color: 'var(--green-main)' }} href="#" aria-label="Instagram"><Instagram size={28} /></motion.a>
-            <motion.a whileHover={{ y: -5, color: 'var(--green-main)' }} href="#" aria-label="WhatsApp"><MessageCircle size={28} /></motion.a>
+            <motion.a whileHover={{ y: -5, color: 'var(--red-light)' }} href="#" aria-label="Instagram"><Instagram size={28} /></motion.a>
+            <motion.a whileHover={{ y: -5, color: 'var(--red-light)' }} href="#" aria-label="WhatsApp"><MessageCircle size={28} /></motion.a>
           </motion.div>
 
           <motion.div 
@@ -189,8 +189,8 @@ const ContactCTA = () => {
           <motion.form onSubmit={handleSubmit} className={styles.form}>
             <motion.input 
               variants={inputVariants}
-              whileFocus={{ scale: 1.02, borderColor: 'var(--green-main)' }}
-              whileHover={{ scale: 1.01 }}
+              whileFocus={{ scale: 1.01, borderColor: 'var(--red-main)' }}
+              whileHover={{ scale: 1.005 }}
               type="text" 
               name="name" 
               placeholder="Your Name" 
@@ -200,8 +200,8 @@ const ContactCTA = () => {
             />
             <motion.input 
               variants={inputVariants}
-              whileFocus={{ scale: 1.02, borderColor: 'var(--green-main)' }}
-              whileHover={{ scale: 1.01 }}
+              whileFocus={{ scale: 1.01, borderColor: 'var(--red-main)' }}
+              whileHover={{ scale: 1.005 }}
               type="tel" 
               name="phone" 
               placeholder="Phone Number" 
@@ -211,8 +211,8 @@ const ContactCTA = () => {
             />
             <motion.input 
               variants={inputVariants}
-              whileFocus={{ scale: 1.02, borderColor: 'var(--green-main)' }}
-              whileHover={{ scale: 1.01 }}
+              whileFocus={{ scale: 1.01, borderColor: 'var(--red-main)' }}
+              whileHover={{ scale: 1.005 }}
               type="email" 
               name="email" 
               placeholder="Email Address" 
@@ -222,8 +222,8 @@ const ContactCTA = () => {
             />
             <motion.select 
               variants={inputVariants}
-              whileFocus={{ scale: 1.02, borderColor: 'var(--green-main)' }}
-              whileHover={{ scale: 1.01 }}
+              whileFocus={{ scale: 1.01, borderColor: 'var(--red-main)' }}
+              whileHover={{ scale: 1.005 }}
               name="program" 
               value={formData.program} 
               onChange={handleChange} 
@@ -237,8 +237,8 @@ const ContactCTA = () => {
             </motion.select>
             <motion.textarea 
               variants={inputVariants}
-              whileFocus={{ scale: 1.02, borderColor: 'var(--green-main)' }}
-              whileHover={{ scale: 1.01 }}
+              whileFocus={{ scale: 1.01, borderColor: 'var(--red-main)' }}
+              whileHover={{ scale: 1.005 }}
               name="message" 
               placeholder="Your Message (Optional)" 
               rows={4} 
