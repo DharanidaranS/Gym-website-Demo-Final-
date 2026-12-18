@@ -48,8 +48,8 @@ const Hero = () => {
         color: "#B91C1C",
         distance: 150,
         enable: true,
-        opacity: 0.45,
-        width: 1.5,
+        opacity: 0.2,
+        width: 1,
       },
       move: {
         direction: "none" as const,
@@ -58,7 +58,7 @@ const Hero = () => {
           default: "bounce" as const,
         },
         random: false,
-        speed: 1.2,
+        speed: 1.1,
         straight: false,
       },
       number: {
@@ -66,10 +66,10 @@ const Hero = () => {
           enable: true,
           area: 800,
         },
-        value: 120,
+        value: 45,
       },
       opacity: {
-        value: 0.6,
+        value: 0.32,
       },
       shape: {
         type: "circle",
